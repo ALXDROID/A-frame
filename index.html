@@ -155,20 +155,158 @@ AFRAME.registerComponent('rounded-glass', {
      <!-- cabina -->
      <!-- CABINA: suelo -->
 <a-box
-    id="sueloCabina"
-    position="0 0.3 0"
-    width="2.5"
+    id="sueloCabinafront"
+    position="0 0.3 -1.2"
+    width="2.7"
     height="0.12"
-    depth="2.5"
-    color="gray">
+    depth="0.12"
+    color="#80512E">
 </a-box>
-          <a-box
-    id="techoCabina"
-    position="0 1.91 0"
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 -1"
+    width="2.5"
+    height="0.03"
+    depth="0.12"
+    color="#966238">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 -0.8"
+    width="2.5"
+    height="0.03"
+    depth="0.2"
+    color="#80512E">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 -0.6"
+    width="2.5"
+    height="0.03"
+    depth="0.1"
+    color="#966238">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 -0.4"
+    width="2.5"
+    height="0.03"
+    depth="0.2"
+    color="#80512E">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 -0.2"
+    width="2.5"
+    height="0.03"
+    depth="0.12"
+    color="#966238">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 0"
+    width="2.5"
+    height="0.03"
+    depth="0.2"
+    color="#80512E">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 0.2"
+    width="2.5"
+    height="0.03"
+    depth="0.1"
+    color="#966238">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 0.4"
+    width="2.5"
+    height="0.03"
+    depth="0.2"
+    color="#80512E">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 0.6"
+    width="2.5"
+    height="0.03"
+    depth="0.18"
+    color="brown">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 0.8"
+    width="2.5"
+    height="0.03"
+    depth="0.1"
+    color="#966238">
+</a-box>
+<a-box
+    id="sueloCabtb"
+    position="0 0.38 1"
+    width="2.5"
+    height="0.03"
+    depth="0.2"
+    color="#80512E">
+</a-box>
+<a-box
+    id="sueloCabinaback"
+    position="0 0.3 1.2"
+    width="2.7"
+    height="0.12"
+    depth="0.12"
+    color="#966238">
+</a-box>
+
+<a-box
+    id="sueloCabinaDer"
+    position="1.22 0.3 0"
+    width="0.12"
+    height="0.12"
+    depth="2.3"
+    color="#80512E">
+</a-box>
+<a-box
+    id="sueloCabinaIzq"
+    position="-1.22 0.3 0"
+    width="0.12"
+    height="0.12"
+    depth="2.3"
+    color="#80512E">
+</a-box>
+
+ <a-box
+    id="techoCabinaFront"
+    position="0 1.91 -1.2"
     width="2.5"
     height="0.12"
-    depth="2.5"
-    color="gray">
+    depth="0.12"
+    color="#80512E">
+</a-box>
+<a-box
+    id="techoCabinaBack"
+    position="0 1.91 1.18"
+    width="2.5"
+    height="0.12"
+    depth="0.12"
+    color="#80512E">
+</a-box>
+<a-box
+    id="techoCabinaDer"
+    position="1.19 1.91 0"
+    width="0.12"
+    height="0.12"
+    depth="2.3"
+    color="#80512E">
+</a-box>
+<a-box
+    id="techoCabinaIzq"
+    position="-1.19 1.91 0"
+    width="0.12"
+    height="0.12"
+    depth="2.3"
+    color="#80512E">
 </a-box>
 
 <!-- VENTANA FRONTAL DE LA CABINA -->
@@ -194,14 +332,14 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.1"
     height="1.5"
     depth="0.12"
-    color="green">
+    color="#80512E">
 </a-box>
 <a-box
     position="1 1 -1.2"
     width="0.1"
     height="1.3"
     depth="0.12"
-    color="green">
+    color="#80512E">
 </a-box>
 
 <a-box
@@ -209,14 +347,14 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.1"
     height="0.5"
     depth="0.12"
-    color="red">
+    color="#80512E">
 </a-box>
 <a-box
     position="0 1.8 -1.2"
     width="0.1"
     height="0.1"
     depth="0.12"
-    color="red">
+    color="#80512E">
 </a-box>
 <!-- Marco inferior -->
 <a-box
@@ -292,25 +430,7 @@ AFRAME.registerComponent('rounded-glass', {
     
 
 
-<!-- Vidrio frontal -->
 
-<!-- PARABRISAS: vidrio -->
-<!-- <a-box
-    id="vidrioFrontal"
-    position="0 1.1 -1.205"
-    width="1.9"
-    height="1.1"
-    depth="0.025"
-    material="color: #36C5F5; opacity: 0.35; transparent: true; side: double">
-</a-box> -->
-
-<!-- Esquinas redondeadas del marco -->
-<!-- <a-sphere position="-0.95 1.65 -1.27" radius="0.15" scale="1 1 0.35" color="#80512E"></a-sphere>
-<a-sphere position="0.95 1.65 -1.27" radius="0.15" scale="1 1 0.35" color="#80512E"></a-sphere>
-<a-sphere position="-0.95 0.55 -1.27" radius="0.15" scale="1 1 0.35" color="#80512E"></a-sphere>
-<a-sphere position="0.95 0.55 -1.27" radius="0.15" scale="1 1 0.35" color="#80512E"></a-sphere> -->
-
-<!-- CURVAS EXTERIORES DEL PARABRISAS -->
 
 <!-- LIMPIAPARABRISAS IZQUIERDO -->
 <a-entity id="limpiaparabrisasIzq" position="-0.8 1.6 -1.24">
@@ -323,7 +443,7 @@ AFRAME.registerComponent('rounded-glass', {
 <a-entity id="limpiaparabrisasDer" position="0.8 1.6 -1.24">
     <a-box position="-0.35 0 0"
         width="0.75" height="0.035" depth="0.025"
-       " color="#222222"></a-box>
+        color="#222222"></a-box>
 </a-entity>
 
 <!-- BOTÓN" FÍSICO DENTRO DE LA CABINA -->
@@ -342,59 +462,43 @@ AFRAME.registerComponent('rounded-glass', {
         width="1.2"></a-text>
 </a-entity>
  -->
-<!-- <a-box
-    id="vidrioFrontal"
-    position="0 1.1 -1.2"
-    width="1.9"
-    height="1.1"
-    depth="0.025"
-    material="color: #36C5F5; opacity: 0.4; transparent: true; side: double">
-</a-box> -->
-<!-- Pared trasera -->
-<!-- <a-box
-    id="paredTrasera"
-    position="0 1.2 1.2"
-    width="2.5"
-    height="1.5"
-    depth="0.12"
-    color="#80512E">
-</a-box> -->
+
 <!-- CABINA: PARED TRASERA -->
 
 <!-- Laterales de la puerta trasera#80512E -->
- <a-box position="-1.15 1.1 1.2"
-    width="0.2" height="1.5" depth="0.12"
+ <a-box position="-1.15 1.1 1.185"
+    width="0.15" height="1.5" depth="0.12"
     color="#80512E"></a-box>
 
-<a-box position="1.15 1.1 1.2"
-    width="0.2" height="1.5" depth="0.12"
+<a-box position="1.15 1.1 1.185"
+    width="0.12" height="1.5" depth="0.12"
     color="#80512E"></a-box> 
 
 <!-- Separaciones entre ventanas y puerta -->
- <a-box position="-0.425 1.1 1.2"
-    width="0.15" height="1.5" depth="0.12"
+ <a-box position="-0.425 1.1 1.15"
+    width="0.12" height="1.5" depth="0.1"
     color="#80512E"></a-box>
 
-<a-box position="0.425 1.1 1.2"
-    width="0.15" height="1.5" depth="0.12"
+<a-box position="0.425 1.1 1.15"
+    width="0.15" height="1.5" depth="0.1"
     color="#80512E"></a-box>
 
 <!-- Parte inferior de las ventanas -->
-<a-box position="-0.775 0.65 1.2"
-    width="0.55" height="0.6" depth="0.12"
+<a-box position="-0.775 0.9 1.15"
+    width="0.55" height="0.1" depth="0.1"
     color="#80512E"></a-box>
 
-<a-box position="0.775 0.65 1.2"
-    width="0.55" height="0.6" depth="0.12"
+<a-box position="0.775 0.9 1.15"
+    width="0.55" height="0.1" depth="0.1"
     color="#80512E"></a-box>
 
 <!-- Parte superior de las ventanas -->
-<a-box position="-0.775 1.65 1.2"
-    width="0.55" height="0.4" depth="0.12"
+<a-box position="-0.775 1.5 1.15"
+    width="0.55" height="0.1" depth="0.12"
     color="#80512E"></a-box>
 
-<a-box position="0.775 1.65 1.2"
-    width="0.55" height="0.4" depth="0.12"
+<a-box position="0.775 1.5 1.15"
+    width="0.55" height="0.1" depth="0.12"
     color="#80512E"></a-box>
 
 <!-- Parte superior de la puerta -->
@@ -423,7 +527,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.18"
-    color="red">
+    color="#966238">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -431,7 +535,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.19"
-    color="white">
+    color="#966238">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -439,7 +543,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.19"
-    color="orange">
+    color="#80512E">
 </a-box>
 
  <a-box
@@ -456,7 +560,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.17"
-    color="limegreen">
+    color="#80512E">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -464,7 +568,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.17"
-    color="pink">
+    color="#966238">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -472,7 +576,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.19"
-    color="purple">
+    color="#966238">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -480,7 +584,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.07"
-    color="cyan">
+    color="#80512E">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -488,7 +592,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.19"
-    color="black">
+    color="#966238">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -496,7 +600,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.15"
-    color="blue">
+    color="#966238">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -504,7 +608,7 @@ AFRAME.registerComponent('rounded-glass', {
     width="0.03"
     height="1.6"
     depth="0.07"
-    color="yellow">
+    color="#80512E">
 </a-box>
  <a-box
     id="paredIzquierda"
@@ -516,102 +620,158 @@ AFRAME.registerComponent('rounded-glass', {
 </a-box>
 <!-- Pared derecha -->
  <a-box
-    id="paredDerecha1"
+    id="paredDer"
     position="1.3 1.1 0"
     width="0.03"
     height="1.6"
-    depth="0.15"
-    color="#966238">
-</a-box>  
-
-     <a-box
-    id="paredDerecha2"
+    depth="0.18"
+    color="#80512E">
+</a-box>
+ <a-box
+    id="paredDer"
     position="1.3 1.1 1.1"
     width="0.03"
     height="1.6"
-    depth="0.16"
+    depth="0.19"
     color="#966238">
-</a-box>  
+</a-box>
  <a-box
-    id="paredDerecha3"
+    id="paredDer"
     position="1.3 1.1 -1.1"
     width="0.03"
     height="1.6"
-    depth="0.2"
-    color="#966238">
-</a-box>   
+    depth="0.19"
+    color="#80512E">
+</a-box>
+
  <a-box
-    id="paredDerechatabla"
+    id="paredDer"
     position="1.3 1.1 -0.84"
     width="0.03"
     height="1.6"
-    depth="0.2"
-    color="#966238">
-</a-box>   
+    depth="0.24"
+    color="brown">
+</a-box>
  <a-box
-    id="paredDerecha4"
+    id="paredDer"
     position="1.3 1.1 0.2"
     width="0.03"
     height="1.6"
-    depth="0.18"
+    depth="0.17"
     color="#966238">
-</a-box>  
+</a-box>
  <a-box
-    id="paredDerecha5"
+    id="paredDer"
     position="1.3 1.1 0.4"
     width="0.03"
     height="1.6"
-    depth="0.2"
-    color="#966238">
-</a-box>  
- <a-box
-    id="paredDerecha6"
-    position="1.3 1.1 0.6"
-    width="0.04"
-    height="1.6"
     depth="0.17"
-    color="#966238">
-</a-box>  
+    color="#80512E">
+</a-box>
  <a-box
-    id="paredDerecha7"
-    position="1.3 1.1 -0.2"
+    id="paredDer"
+    position="1.3 1.1 0.6"
     width="0.03"
     height="1.6"
-    depth="0.2"
+    depth="0.19"
     color="#966238">
-</a-box>  
+</a-box>
  <a-box
-    id="paredDerecha8"
+    id="paredDer"
+    position="1.3 1.1 -0.26"
+    width="0.03"
+    height="1.6"
+    depth="0.07"
+    color="#80512E">
+</a-box>
+ <a-box
+    id="paredDer"
     position="1.3 1.1 -0.4"
+    width="0.03"
+    height="1.6"
+    depth="0.19"
+    color="black">
+</a-box>
+ <a-box
+    id="paredDer"
+    position="1.3 1.1 -0.6"
     width="0.03"
     height="1.6"
     depth="0.15"
     color="#966238">
-</a-box>  
- <a-box
-    id="paredDerecha9"
-    position="1.3 1.1 -0.6"
-    width="0.03"
-    height="1.6"
-    depth="0.2"
-    color="#966238">
-</a-box>  
- <a-box
-    id="paredDerecha10"
-    position="1.3 1.1 -0.1"
-    width="0.03"
-    height="1.6"
-    depth="0.25"
-    color="#966238">
 </a-box>
-  <a-box
-    id="paredDerecha11"
+ <a-box
+    id="paredDer"
+    position="1.3 1.1 -0.16"
+    width="0.03"
+    height="1.6"
+    depth="0.07"
+    color="#80512E">
+</a-box>
+ <a-box
+    id="paredDer"
     position="1.3 1.1 0.85"
     width="0.03"
     height="1.6"
-    depth="0.28"
-    color="#966238">
+    depth="0.26"
+    color="grey">
 </a-box>  
+<!-- SOPORTES VERTICALES DEL TECHITO -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Título de la página</title>
+</head>
+<body>
+    
+</body>
+</html>
+<a-cylinder position="-1.12 2.25 -1"
+    radius="0.075" height="0.7"
+    color="#704626"></a-cylinder>
+
+<a-cylinder position="1.12 2.25 -1"
+    radius="0.075" height="0.7"
+    color="#704626"></a-cylinder>
+
+<a-cylinder position="-1.12 2.25 1"
+    radius="0.075" height="0.7"
+    color="#704626"></a-cylinder>
+
+<a-cylinder position="1.12 2.25 1"
+    radius="0.075" height="0.7"
+    color="#704626"></a-cylinder>
+
+
+<!-- VIGAS SUPERIORES -->
+
+<a-cylinder position="0 2.58 -1"
+    radius="0.065" height="2.5"
+    rotation="0 0 90"
+    color="#80512E"></a-cylinder>
+
+<a-cylinder position="0 2.58 1"
+    radius="0.065" height="2.5"
+    rotation="0 0 90"
+    color="#80512E"></a-cylinder>
+
+
+<!-- TECHO DE MADERA: DOS AGUAS -->
+
+<a-box position="0 2.55 -0.62"
+    width="2.9"
+    height="0.12"
+    depth="1.35"
+    rotation="-10 0 0"
+    color="#80512E"></a-box>
+
+<a-box position="0 2.55 0.62"
+    width="2.9"
+    height="0.12"
+    depth="1.35"
+    rotation="10 0 0"
+    color="#966238<!--  -->"></a-box>
   <!-- Troncos laterales -->
    <a-cylinder position="0 0.12 1.3"
     radius="0.18" height="5"
@@ -667,7 +827,7 @@ AFRAME.registerComponent('rounded-glass', {
   <a-cylinder position="0 0.12 -2.7"
     radius="0.18" height="5"
     rotation="0 0 90"
-  X, €color="orange"></a-cylinder>
+    color="orange"></a-cylinder>
      <a-cylinder position="0 0.12 3"
     radius="0.18" height="5"
     rotation="0 0 90"
@@ -688,10 +848,10 @@ rotation="-90 0 0"></a-entity>
 
 <a-entity id="light" light="type: ambient; color: #888"></a-entity>
 <!-- CÁMARA DESDE el agua -->
-<a-entity
+<!-- <a-entity
     id="camaraAerea"
     position="0 -0.4 -4.5"
-    rotation="0 0 0">
+    rotation="0 0 0"> -->
 <!-- CÁMARA DESDE ARRIBA -->
 <!-- <a-entity
     id="camaraAerea"
@@ -701,36 +861,169 @@ rotation="-90 0 0"></a-entity>
         wasd-controls-enabled="false"
         look-controls-enabled="true">
     </a-camera> -->
-     <a-camera
+  <!--    <a-camera
             wasd-controls="enabled: true"
             look-controls="
                 enabled: true;
                 magicWindowTrackingEnabled: true;
-                touchEnabled: true">
+                touchEnabled: true"> -->
                 <!-- <a-entity
     cursor="rayOrigin: mouse"
     raycaster="objects: .boton-limpiaparabrisas">
 </a-entity> -->
-        </a-camera>
+        <!-- </a-camera> -->
+        <a-entity id="camaraAerea"
+          position="0 -0.4 -4.5">
+
+  <!--   <a-camera
+        id="camara"
+        wasd-controls="enabled: false"
+        look-controls="
+            enabled: false;
+            touchEnabled: true;
+            magicWindowTrackingEnabled: false">
+    </a-camera> -->
+    <a-camera
+    id="camara"
+    wasd-controls="enabled: false"
+    look-controls="
+        enabled: false;
+        touchEnabled: true;
+        magicWindowTrackingEnabled: false">
+
+    <!-- BURBUJAS AL NADAR -->
+    <a-entity id="burbujas" visible="false">
+
+        <a-sphere
+            position="-0.35 -0.3 -1.2"
+            radius="0.025"
+            color="#DDFBFF"
+            material="transparent: true; opacity: 0.7"
+            animation="property: position; from: -0.35 -0.3 -1.2; to: -0.35 0.7 -1.2; dur: 2200; loop: true">
+        </a-sphere>
+
+        <a-sphere
+            position="0.3 -0.5 -1.5"
+            radius="0.035"
+            color="#FFFFFF"
+            material="transparent: true; opacity: 0.6"
+            animation="property: position; from: 0.3 -0.5 -1.5; to: 0.3 0.6 -1.5; dur: 2800; loop: true">
+        </a-sphere>
+
+        <a-sphere
+            position="0.1 -0.4 -0.9"
+            radius="0.02"
+            color="#DDFBFF"
+            material="transparent: true; opacity: 0.8"
+            animation="property: position; from: 0.1 -0.4 -0.9; to: 0.1 0.8 -0.9; dur: 1800; loop: true">
+        </a-sphere>
+
+    </a-entity>
+
+</a-camera>
+
 </a-entity>
 </a-scene>
 <button id="btnLimpiaMovil">
     🧹 LIMPIAPARABRISAS: OFF
 </button>
+<button id="btnSubirBalsa">
+    🚣 SUBIR
+</button>
+<div id="controles">
 
+    <div class="fila">
+        <button data-move="up">▲</button>
+    </div>
+
+    <div class="fila">
+        <button data-move="left">◀</button>
+        <button data-move="down">▼</button>
+        <button data-move="right">▶</button>
+    </div>
+
+</div>
 <style>
 #btnLimpiaMovil {
     position: fixed;
     right: 15px;
-    bottom: 25px;
+    bottom: 70px;
     z-index: 9999;
     padding: 16px;
     border: 2px solid white;
     border-radius: 15px;
     background: #168B45;
     color: white;
-    font-size: 15px;
+    font-size: 12px;
     font-weight: bold;
+}
+/* Evitar selección de texto */
+* {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+/* Evitar gestos del navegador */
+html, body {
+    touch-action: none;
+    overscroll-behavior: none;
+}
+
+#controles,
+#controles button,
+#btnLimpiaMovil {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+#controles button {
+    cursor: pointer;
+}
+#controles {
+    position: fixed;
+    left: 15px;
+    bottom: 20px;
+    z-index: 9998;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    touch-action: none;
+}
+
+#controles .fila {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+}
+
+#controles button {
+    width: 55px;
+    height: 48px;
+    border: 2px solid white;
+    border-radius: 12px;
+    background: rgba(20,50,70,0.85);
+    color: white;
+    font-size: 22px;
+    touch-action: none;
+}
+#btnSubirBalsa {
+    display: none;
+    position: fixed;
+    right: 15px;
+    bottom: 20px;
+    z-index: 10000;
+    padding: 16px;
+    border: 2px solid white;
+    border-radius: 15px;
+    background: #168B45;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    touch-action: none;
 }
 </style>
 
@@ -787,6 +1080,279 @@ document.addEventListener('DOMContentLoaded', function () {
         iniciarLimpiaparabrisas();
     } else {
         escena.addEventListener('loaded', iniciarLimpiaparabrisas, { once: true });
+    }
+
+});
+
+
+</script>
+
+<script>
+    
+document.addEventListener('DOMContentLoaded', function () {
+
+    const escena = document.querySelector('a-scene');
+
+    function iniciarNavegacion() {
+
+        const camara = document.querySelector('#camara');
+        const rig = document.querySelector('#camaraAerea');
+        const balsa = document.querySelector('#balsa');
+        const canvas = escena.canvas;
+
+        if (!camara || !rig || !balsa || !canvas) return;
+
+        // ESTADO DE LA CÁMARA
+        let anguloX = 0;
+        let anguloY = 0;
+
+        let tocando = false;
+        let ultimoX = 0;
+        let ultimoY = 0;
+
+        let movimientos = {};
+        let cayendo = false;
+        let nadando = false;
+        let subiendo = false;
+
+const burbujas = document.querySelector('#burbujas');
+const botonSubir = document.querySelector('#btnSubirBalsa');
+
+botonSubir.style.display = 'none';
+
+        const sensibilidad = 0.004;
+        const velocidad = 2.2;
+
+        // EVITAR GESTOS DEL NAVEGADOR
+        canvas.style.touchAction = 'none';
+
+        // MIRAR DESLIZANDO EL DEDO
+        canvas.addEventListener('pointerdown', function(e) {
+
+            if (e.pointerType === 'mouse' && e.button !== 0) return;
+
+            tocando = true;
+
+            ultimoX = e.clientX;
+            ultimoY = e.clientY;
+
+            canvas.setPointerCapture(e.pointerId);
+            e.preventDefault();
+
+        });
+
+        canvas.addEventListener('pointermove', function(e) {
+
+            if (!tocando) return;
+
+            const dx = e.clientX - ultimoX;
+            const dy = e.clientY - ultimoY;
+
+            ultimoX = e.clientX;
+            ultimoY = e.clientY;
+
+            anguloY -= dx * sensibilidad;
+            anguloX -= dy * sensibilidad;
+
+            anguloX = Math.max(-1.45, Math.min(1.45, anguloX));
+
+            camara.object3D.rotation.order = 'YXZ';
+            camara.object3D.rotation.x = anguloX;
+            camara.object3D.rotation.y = anguloY;
+
+            e.preventDefault();
+
+        });
+
+        function terminarToque() {
+            tocando = false;
+        }
+
+        canvas.addEventListener('pointerup', terminarToque);
+        canvas.addEventListener('pointercancel', terminarToque);
+        canvas.addEventListener('lostpointercapture', terminarToque);
+
+        // BOTONES DE DESPLAZAMIENTO
+        document.querySelectorAll('[data-move]').forEach(boton => {
+
+            const direccion = boton.dataset.move;
+
+            boton.addEventListener('pointerdown', function(e) {
+
+                e.preventDefault();
+                e.stopPropagation();
+
+                movimientos[direccion] = true;
+                boton.setPointerCapture(e.pointerId);
+
+            });
+
+            function soltar(e) {
+                movimientos[direccion] = false;
+                e.preventDefault();
+            }
+
+            boton.addEventListener('pointerup', soltar);
+            boton.addEventListener('pointercancel', soltar);
+            boton.addEventListener('lostpointercapture', soltar);
+
+        });
+        
+        //==================================
+// VOLVER A SUBIR A LA BALSA
+// ==================================
+
+botonSubir.addEventListener('pointerdown', function(e) {
+
+    e.preventDefault();
+
+    if (!nadando) return;
+
+    nadando = false;
+    cayendo = false;
+    subiendo = true;
+
+    // Ocultar burbujas y botón
+    burbujas.setAttribute('visible', false);
+    botonSubir.style.display = 'none';
+
+    // Detener cualquier movimiento
+    movimientos = {};
+
+    // Restablecer la mirada
+    anguloX = 0;
+    anguloY = 0;
+
+    camara.object3D.rotation.set(0, 0, 0);
+    rig.object3D.rotation.set(0, 0, 0);
+
+    // Volver suavemente al interior de la cabina
+    rig.removeAttribute('animation__subir');
+
+    rig.setAttribute('animation__subir', {
+        property: 'position',
+        to: '0 -0.3 -4.5',
+        dur: 1500,
+        easing: 'easeOutCubic'
+    });
+// ESPERAR A QUE TERMINE LA ANIMACIÓN
+setTimeout(function() {
+
+    rig.removeAttribute('animation__subir');
+
+    // Asegurar posición final
+    rig.object3D.position.set(0, -0.3, -4.5);
+
+    rig.object3D.rotation.set(0, 0, 0);
+
+    subiendo = false;
+
+    console.log('Ya estás nuevamente en la cabina');
+
+}, 1550);
+    console.log('¡Has vuelto a subir a la balsa!');
+
+});
+
+        // CAÍDA Y FLOTACIÓN
+        let tiempo = 0;
+
+        function actualizar() {
+
+            const dt = Math.min(
+                escena.timeDelta / 1000 || 0.016,
+                0.05
+            );
+
+            const posicion = rig.object3D.position;
+
+            // MOVIMIENTO HORIZONTAL
+            let adelante = 0;
+            let lateral = 0;
+
+            if (movimientos.up) adelante -= velocidad * dt;
+            if (movimientos.down) adelante += velocidad * dt;
+
+            if (movimientos.left) lateral -= velocidad * dt;
+            if (movimientos.right) lateral += velocidad * dt;
+
+            posicion.x += lateral * Math.cos(anguloY)
+                        + adelante * Math.sin(anguloY);
+
+            posicion.z += -lateral * Math.sin(anguloY)
+                        + adelante * Math.cos(anguloY);
+
+            // COMPROBAR SI SALIMOS DE LOS TRONCOS
+            const centroBalsa = new THREE.Vector3();
+
+            balsa.object3D.getWorldPosition(centroBalsa);
+
+            const posMundo = new THREE.Vector3();
+
+            rig.object3D.getWorldPosition(posMundo);
+
+            const distanciaX = Math.abs(posMundo.x - centroBalsa.x);
+            const distanciaZ = Math.abs(posMundo.z - centroBalsa.z);
+
+            if (!cayendo && !nadando && !subiendo &&
+                (distanciaX > 3.2 || distanciaZ > 3.2)) {
+
+                cayendo = true;
+
+                console.log('¡Cuidado! Has caído al agua');
+
+            }
+
+            // CAER HASTA EL NIVEL DEL AGUA
+            if (cayendo) {
+
+                posicion.y -= 2.0 * dt;
+
+                if (posicion.y <= -1.45) {
+
+                    posicion.y = -1.45;
+
+                    cayendo = false;
+                    nadando = true;
+burbujas.setAttribute('visible', true);
+botonSubir.style.display = 'block';
+                    console.log('Ahora estás nadando');
+
+                }
+
+            }
+
+            // FLOTACIÓN SUAVE
+            if (nadando) {
+
+                tiempo += dt;
+
+                posicion.y = -1.45 + Math.sin(tiempo * 2) * 0.035;
+                
+// BALANCEO LATERAL COMO SI HUBIERA OLAS
+    rig.object3D.rotation.z =
+        Math.sin(tiempo * 1.5) * 0.035;
+
+    // PEQUEÑA INCLINACIÓN HACIA ADELANTE Y ATRÁS
+    rig.object3D.rotation.x =
+        Math.sin(tiempo * 1.2) * 0.015;
+
+            }
+
+            requestAnimationFrame(actualizar);
+
+        }
+
+        actualizar();
+
+        console.log('Navegación de la balsa activada');
+
+    }
+
+    if (escena.hasLoaded) {
+        iniciarNavegacion();
+    } else {
+        escena.addEventListener('loaded', iniciarNavegacion, { once: true });
     }
 
 });
